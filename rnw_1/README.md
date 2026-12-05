@@ -1,12 +1,6 @@
 # Breast Cancer Classification using Deep Learning (ANN)
 
 <div align="center">
-
-## 📂 Project Resources
-
-**Google Drive Notebook:**  
-https://drive.google.com/file/d/1Bwwn1Rdp_Eqa4GLRLw5_6Z9JZCN6idag/view?usp=drive_link
-
 </div>
 
 ---
